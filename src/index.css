@@ -1,0 +1,13 @@
+@import "../resources/css/site.css";
+@source "./";
+@source "./db";
+
+/* Explicit font-mono family for code viewer & tabular figures */
+@theme {
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Preview utility compatibility for user-provided Antlers snippet */
+@utility text-apple-500 {
+  color: #0095da;
+}

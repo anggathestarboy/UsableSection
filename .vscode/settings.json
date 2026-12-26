@@ -1,0 +1,12 @@
+{
+  "tailwindCSS.experimental.configFile": "resources/css/site.css",
+  "tailwindCSS.includeLanguages": {
+    "html": "html",
+    "javascript": "javascript",
+    "typescript": "html",
+    "typescriptreact": "html",
+    "css": "css",
+    "postcss": "css",
+    "antlers": "html"
+  }
+}

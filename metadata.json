@@ -1,0 +1,6 @@
+{
+  "name": "Usable Section",
+  "description": "Developer-oriented HTML, Tailwind CSS, and Statamic Antlers UI components library with live isolated previews, source code viewer, and full-stack admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
